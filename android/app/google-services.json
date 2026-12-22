@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616439997169",
+    "project_id": "sv-batch-2",
+    "storage_bucket": "sv-batch-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616439997169:android:3428a0fd34fd4b63577f50",
+        "android_client_info": {
+          "package_name": "com.example.chat_nest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV1EHtNccmnqw_rz1tCz4uszsmT2RFot0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
