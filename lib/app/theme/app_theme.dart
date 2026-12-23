@@ -30,9 +30,52 @@ class AppTheme {
       titleMedium: AppTextStyles.title,
       bodyMedium: AppTextStyles.body,
       bodySmall: AppTextStyles.caption
-    )
+    ),
 
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: AppColors.surface,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
+      hintStyle: AppTextStyles.body.copyWith(color: AppColors.textSecondary),
+      errorStyle: AppTextStyles.caption.copyWith(color: AppColors.error),
+      prefixIconColor: AppColors.textSecondary,
+      suffixIconColor: AppColors.textSecondary,
+      enabledBorder: _fieldBorder(AppColors.border),
+      focusedBorder: _fieldBorder(AppColors.primary),
+      errorBorder: _fieldBorder(AppColors.error),
+      focusedErrorBorder: _fieldBorder(AppColors.error),
+    ),
 
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ButtonStyle(
+        minimumSize: const WidgetStatePropertyAll(Size.fromHeight(52)),
+        elevation: const WidgetStatePropertyAll(0),
+        // Darker blue while the button is pressed
+        backgroundColor: WidgetStateProperty.resolveWith(
+          (states) => states.contains(WidgetState.pressed)
+              ? AppColors.primaryDark
+              : AppColors.primary,
+        ),
+        foregroundColor: const WidgetStatePropertyAll(AppColors.textOnPrimary),
+        textStyle: const WidgetStatePropertyAll(AppTextStyles.button),
+        shape: WidgetStatePropertyAll(
+          RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+        ),
+      ),
+    ),
 
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        foregroundColor: AppColors.primary,
+        padding: const EdgeInsets.symmetric(horizontal: 4),
+        minimumSize: const Size(0, 40),
+        textStyle: AppTextStyles.caption.copyWith(fontWeight: FontWeight.w600),
+      ),
+    ),
+  );
+
+  static OutlineInputBorder _fieldBorder(Color color) => OutlineInputBorder(
+    borderRadius: BorderRadius.circular(12),
+    borderSide: BorderSide(color: color),
   );
 }
