@@ -14,10 +14,10 @@ class AppPages {
       page: () => const LoginView(),
       binding: BindingsBuilder(() => Get.lazyPut(() => LoginController())),
     ),
-    // GetPage(
-    //   name: AppRoutes.signup,
-    //   page: () => const SignupView(),
-    //   binding: BindingsBuilder(() => Get.lazyPut(() => SignupController())),
-    // ),
+    GetPage(
+      name: AppRoutes.signup,
+      page: () => const SignupView(),
+      binding: BindingsBuilder(() => Get.lazyPut(() => SignupController())),
+    ),
   ];
 }
